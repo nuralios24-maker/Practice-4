@@ -5,10 +5,8 @@ x = {
   "city": "New York"
 }
 
-# convert into JSON:
 y = json.dumps(x)
 
-# the result is a JSON string:
 print(y)
 
 print(json.dumps({"name": "John", "age": 30}))
